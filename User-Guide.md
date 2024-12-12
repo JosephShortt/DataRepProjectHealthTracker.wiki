@@ -1,4 +1,4 @@
-Welcome to the DataRepProjectHealthTracker wiki!
+Welcome to the HealthTracker wiki!
 
 This React App allows you to create,read, update and delete health entry items. 
 These each contain the following information: 
